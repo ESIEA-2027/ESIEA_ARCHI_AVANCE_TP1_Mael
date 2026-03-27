@@ -1,3 +1,5 @@
+package step1;
+
 public abstract class Foo {
     public static String madeBy = "Maël";
     private String aThing;

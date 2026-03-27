@@ -1,3 +1,5 @@
+package step1;
+
 public class Bar extends Foo {
     protected String anotherThing;
 
@@ -8,6 +10,6 @@ public class Bar extends Foo {
 
     @Override
     protected void doSomethingExtended() {
-        System.out.println("Extended by Bar !");
+        System.out.println("Extended by step1.Bar !");
     }
 }
